@@ -4,13 +4,13 @@ Canonical, machine-readable copies of the Tennessee Academic Standards for Socia
 
 **Valid year:** 2026-27 — the last year of the current standards before the 2024-adopted revisions take effect in 2027-28.
 
-> **The 2027-28 set has started landing in [`standards-2027-28/`](standards-2027-28/).**
-> It does **not** replace this folder — 2026-27 is the live year until it is not,
-> and a consumer switches years by switching files. U.S. History (US.01–US.94,
-> verified) is in; the other six courses are not yet ingested. The course
-> renumbers end to end: 95 standards become 94, the course now **opens with
-> Reconstruction**, and one 2016 standard (US.03) becomes three. The old→new
-> mapping is the **state's own** crosswalk, not ours.
+> **The 2027-28 standards live in their own repository:**
+> [`Trooptoteacher/2027-28-Tn-Social-Studies-Standards`](https://github.com/Trooptoteacher/2027-28-Tn-Social-Studies-Standards)
+> — 20 courses, 1,012 standards, parsed verbatim from the official TDOE PDF, with its own
+> GOVERNANCE.md and a computed crosswalk. **That repo is the source of truth for 2027-28.**
+> This one is not superseded: 2026-27 stays current for this school year's teaching, and the two
+> years run side by side. A standard code is **not** a stable identifier across them — 75 of the
+> U.S. History codes moved — so never carry an asset forward by code alone.
 
 ## Contents — 485 standards across 7 courses
 
