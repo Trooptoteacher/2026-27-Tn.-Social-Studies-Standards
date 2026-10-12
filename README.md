@@ -4,6 +4,14 @@ Canonical, machine-readable copies of the Tennessee Academic Standards for Socia
 
 **Valid year:** 2026-27 — the last year of the current standards before the 2024-adopted revisions take effect in 2027-28.
 
+> **The 2027-28 set has started landing in [`standards-2027-28/`](standards-2027-28/).**
+> It does **not** replace this folder — 2026-27 is the live year until it is not,
+> and a consumer switches years by switching files. U.S. History (US.01–US.94,
+> verified) is in; the other six courses are not yet ingested. The course
+> renumbers end to end: 95 standards become 94, the course now **opens with
+> Reconstruction**, and one 2016 standard (US.03) becomes three. The old→new
+> mapping is the **state's own** crosswalk, not ours.
+
 ## Contents — 485 standards across 7 courses
 
 | Level | File (`standards/…`) | Prefix | Codes | Standards | Geo | Status |
